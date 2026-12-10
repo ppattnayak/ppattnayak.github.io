@@ -1,1 +1,1 @@
-User-agent: *\nAllow: /
+Sitemap: https://priyanpattnayak.com/sitemap.xml
