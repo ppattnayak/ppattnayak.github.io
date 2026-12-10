@@ -103,6 +103,8 @@ You can find my publications, blogs, and recorded talks here.
 
 ---
 ## Blogs & Talks
+- 🎤 **Beyond the AI Demo: How to Ship LLM Features That Actually Work in Production** – Global Data & AI Virtual Tech Conference (GDAI) 2026
+  [GDAI 2026 speaker announcement](https://www.linkedin.com/posts/dataglobal-hub_ai-future-innovation-activity-7479247154524418048-VocH)
 - 🎤 **Evaluating Multilingual LLM Safety Across 12 Indic Languages** –  Applied AI Summit 2026
   [Applied AI Summit Day 1 - Generative AI](https://apppliedaisummit.org/indicsafe-evaluating-multilingual-llm-safety-in-south-asia/)
 - 🎤 **Chaos Testing for Chatbots: Simulating Customers to Evaluate AI Agents** –  Nerdearla 2026, Chile
