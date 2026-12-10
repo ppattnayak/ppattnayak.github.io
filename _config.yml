@@ -1,4 +1,5 @@
 title: "Priyaranjan Pattnayak"
+name: "Priyaranjan Pattnayak"
 email: "priyaranjanpattnayak@gmail.com"
 description: >-
   Senior Principal Data Scientist at Oracle Cloud. Specializing in NLP, Generative AI, and AI for enterprise.
@@ -30,3 +31,13 @@ author:
     - label: "Oracle Blog"
       icon: "fas fa-blog"
       url: "https://blogs.oracle.com/authors/priyan-pattnayak"
+
+# Fills the theme's schema.org Person block (_includes/schema.html)
+social:
+  type: Person
+  name: "Priyaranjan Pattnayak"
+  links:
+    - "https://scholar.google.com/citations?user=gXWbDuUAAAAJ"
+    - "https://www.linkedin.com/in/priyaranjanpattnayak"
+    - "https://github.com/ppattnayak"
+    - "https://blogs.oracle.com/authors/priyan-pattnayak"
