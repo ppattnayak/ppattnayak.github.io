@@ -2,10 +2,12 @@ title: "Priyaranjan Pattnayak"
 name: "Priyaranjan Pattnayak"
 email: "priyaranjanpattnayak@gmail.com"
 description: >-
-  Senior Principal Data Scientist at Oracle Cloud. Specializing in NLP, Generative AI, and AI for enterprise.
+  Lead Principal Applied Scientist at Oracle Cloud. Specializing in NLP, Generative AI, and AI for enterprise.
 baseurl: ""
 # Force all traffic to primary domain
 url: "https://priyanpattnayak.com"
+# Image used for link previews (og:image)
+og_image: /assets/PriyanHeadshotsq.png
 theme: minimal-mistakes-jekyll
 plugins:
   - jekyll-feed
