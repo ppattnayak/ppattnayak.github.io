@@ -5,14 +5,13 @@ title: "Priyaranjan Pattnayak"
 header:
   overlay_color: "#000"
   overlay_filter: "0.3"
-  overlay_image: /assets/images/banner.jpg
   actions:
     - label: "View CV"
       url: "/assets/cv.pdf"
-excerpt: "Senior Principal Data Scientist at Oracle Cloud. Researcher in NLP, Generative AI, and large-scale AI systems."
+excerpt: "Lead Principal Applied Scientist at Oracle Cloud. Researcher in NLP, Generative AI, and large-scale AI systems."
 ---
 
-Priyaranjan (“Priyan”) Pattnayak is a Senior Principal Data Scientist at Oracle Cloud working on Generative AI, NLP, and AI robustness and leading research initiatives for low to extremely low resource languages, enterprise scale multilingual and multimodal systems.
+Priyaranjan (“Priyan”) Pattnayak is a Lead Principal Applied Scientist at Oracle Cloud working on Generative AI, NLP, and AI robustness and leading research initiatives for low to extremely low resource languages, enterprise scale multilingual and multimodal systems.
 
 My research focuses on building production-grade AI frameworks that power real-world business experiences, combining deep learning, tokenization research, document understanding, and conversational agents.
 
@@ -137,7 +136,7 @@ You can find my publications, blogs, and recorded talks here.
 ## Experience
 
 ### Oracle Cloud (2018–Present)  
-**Senior Principal Data Scientist**  
+**Lead Principal Applied Scientist**  
 - Leading development of Generative AI and NLP capabilities across enterprise applications  
 - Architecting multi-turn conversation systems, tokenization pipelines, and hybrid response engines  
 - Spearheading research collaborations and patentable innovations in AI observability and dynamic routing
